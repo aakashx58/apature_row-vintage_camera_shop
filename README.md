@@ -2,6 +2,8 @@
 
 Vintage camera shop & servicing bench in Berlin. Hand-calibrated rangefinders, TLRs, SLRs, Super 8 and medium format film cameras.
 
+<img width="1914" height="891" alt="image" src="https://github.com/user-attachments/assets/69b4bda3-2705-4424-b136-2b0e4fc6af08" />
+
 This is an [AI Studio](https://ai.studio) applet built with **Next.js 15**, **React 19**, and **TypeScript**, styled with **Tailwind CSS 4**. It features a 120fps animated hero carousel, a camera catalog with add-to-cart flow, a visit-booking form, and an animated 9-blade aperture iris bench — plus optional Gemini AI capabilities.
 
 ---
